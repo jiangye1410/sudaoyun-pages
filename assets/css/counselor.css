@@ -1,0 +1,51 @@
+/* 教师端扩展 */
+.hero-card{display:flex;align-items:center;gap:var(--sp-6);background:linear-gradient(120deg,var(--brand) 0%,var(--brand-deep) 100%);color:var(--card);border-radius:var(--radius-lg);padding:var(--sp-8) var(--sp-10);margin-bottom:var(--sp-4);position:relative;overflow:hidden}
+.hero-card::after{content:"";position:absolute;right:-60px;top:-120px;width:320px;height:320px;border:1px solid var(--on-brand-2);border-radius:50%}
+.hero-card .ht{font-size:26px;font-weight:600;position:relative;z-index:1}
+.hero-card .hs{font-size:var(--fs-sm);color:var(--on-brand-3);margin-top:var(--sp-2);position:relative;z-index:1}
+.hero-card .hm{margin-left:auto;display:flex;gap:var(--sp-8);position:relative;z-index:1}
+.hero-card .hm div{text-align:center}
+.hero-card .hm b{display:block;font-size:30px;font-weight:600;line-height:1.2}
+.hero-card .hm span{font-size:var(--fs-xs);color:var(--on-brand-3)}
+.entry-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-3)}
+.entry{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-4);border:1px solid var(--line-soft);border-radius:var(--radius);background:var(--card);text-align:left;transition:border-color .16s,background-color .16s,transform .16s}
+.entry:hover{border-color:var(--brand-line);background:var(--brand-soft);transform:translateY(-2px)}
+.entry .ei{width:36px;height:36px;border-radius:var(--radius);background:var(--brand-soft);color:var(--brand);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.entry strong{display:block;font-size:var(--fs-sm);font-weight:600}
+.entry small{display:block;font-size:var(--fs-xs);color:var(--faint);margin-top:2px}
+.student-line{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,.8fr) 90px auto;align-items:center;gap:var(--sp-3);padding:var(--sp-4) var(--sp-5);border-bottom:1px solid var(--line-soft);font-size:var(--fs-sm)}
+.student-line:last-child{border-bottom:0}
+.student-line .nm{font-weight:600}
+.student-line .bd{color:var(--muted);text-align:right}
+.portrait{width:120px;height:168px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow-2)}
+.score-card{background:linear-gradient(120deg,var(--gold) 0%,var(--gold-deep) 100%);color:var(--card);border-radius:var(--radius-lg);padding:var(--sp-8);display:flex;align-items:center;gap:var(--sp-10);margin-bottom:var(--sp-4)}
+.score-card .v{font-size:56px;font-weight:600;line-height:1}
+.score-card .t{font-size:var(--fs-lg);font-weight:600}
+.score-card .s{font-size:var(--fs-sm);color:var(--on-brand-3);margin-top:var(--sp-2)}
+.info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3) var(--sp-8)}
+@media(max-width:1180px){.entry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-card{flex-wrap:wrap}.hero-card .hm{margin-left:0}}
+
+
+/* 辅导员端扩展 */
+.chart-line{width:100%;height:220px;display:block}
+.chart-line svg{width:100%;height:100%;overflow:visible}
+.axis{font-size:var(--fs-xs);fill:var(--faint)}
+.grid-line{stroke:var(--line-soft);stroke-width:1}
+.star-row{display:flex;align-items:center;gap:var(--sp-3);font-size:var(--fs-sm);margin-bottom:var(--sp-3)}
+.star-row .bar{flex:1;height:10px;background:var(--bg);border-radius:var(--radius-pill);overflow:hidden}
+.star-row .bar i{display:block;height:100%;background:var(--gold);border-radius:var(--radius-pill)}
+.star-row .pct{width:44px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.warn-tag{display:inline-flex;align-items:center;height:22px;padding:0 var(--sp-3);border-radius:var(--radius-pill);font-size:var(--fs-xs);font-weight:500}
+.warn-tag.severe{background:var(--danger-bg);color:var(--danger-ink)}
+.warn-tag.alert{background:var(--warning-bg);color:var(--warning-ink)}
+.warn-tag.notice{background:var(--brand-soft);color:var(--brand)}
+.heat{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;height:64px}
+.heat i{display:block;border-radius:3px;background:var(--brand-soft);min-height:6px}
+.heat i.l2{background:var(--brand-2)}
+.heat i.l3{background:var(--brand)}
+.heat i.l4{background:var(--brand-deep)}
+.grade-pill{display:inline-flex;align-items:center;height:24px;padding:0 var(--sp-3);border-radius:var(--radius-pill);font-size:var(--fs-xs);font-weight:600}
+.grade-pill.excellent{background:var(--success-bg);color:var(--success-ink)}
+.grade-pill.pass{background:var(--brand-soft);color:var(--brand)}
+.grade-pill.fail{background:var(--danger-bg);color:var(--danger-ink)}
+@media(max-width:1180px){.heat{grid-template-columns:repeat(6,minmax(0,1fr))}}
