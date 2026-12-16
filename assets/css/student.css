@@ -1,0 +1,41 @@
+/* 教师端扩展 */
+.hero-card{display:flex;align-items:center;gap:var(--sp-6);background:linear-gradient(120deg,var(--brand) 0%,var(--brand-deep) 100%);color:var(--card);border-radius:var(--radius-lg);padding:var(--sp-8) var(--sp-10);margin-bottom:var(--sp-4);position:relative;overflow:hidden}
+.hero-card::after{content:"";position:absolute;right:-60px;top:-120px;width:320px;height:320px;border:1px solid var(--on-brand-2);border-radius:50%}
+.hero-card .ht{font-size:26px;font-weight:600;position:relative;z-index:1}
+.hero-card .hs{font-size:var(--fs-sm);color:var(--on-brand-3);margin-top:var(--sp-2);position:relative;z-index:1}
+.hero-card .hm{margin-left:auto;display:flex;gap:var(--sp-8);position:relative;z-index:1}
+.hero-card .hm div{text-align:center}
+.hero-card .hm b{display:block;font-size:30px;font-weight:600;line-height:1.2}
+.hero-card .hm span{font-size:var(--fs-xs);color:var(--on-brand-3)}
+.entry-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-3)}
+.entry{display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-4);border:1px solid var(--line-soft);border-radius:var(--radius);background:var(--card);text-align:left;transition:border-color .16s,background-color .16s,transform .16s}
+.entry:hover{border-color:var(--brand-line);background:var(--brand-soft);transform:translateY(-2px)}
+.entry .ei{width:36px;height:36px;border-radius:var(--radius);background:var(--brand-soft);color:var(--brand);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.entry strong{display:block;font-size:var(--fs-sm);font-weight:600}
+.entry small{display:block;font-size:var(--fs-xs);color:var(--faint);margin-top:2px}
+.student-line{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,.8fr) 90px auto;align-items:center;gap:var(--sp-3);padding:var(--sp-4) var(--sp-5);border-bottom:1px solid var(--line-soft);font-size:var(--fs-sm)}
+.student-line:last-child{border-bottom:0}
+.student-line .nm{font-weight:600}
+.student-line .bd{color:var(--muted);text-align:right}
+.portrait{width:120px;height:168px;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow-2)}
+.score-card{background:linear-gradient(120deg,var(--gold) 0%,var(--gold-deep) 100%);color:var(--card);border-radius:var(--radius-lg);padding:var(--sp-8);display:flex;align-items:center;gap:var(--sp-10);margin-bottom:var(--sp-4)}
+.score-card .v{font-size:56px;font-weight:600;line-height:1}
+.score-card .t{font-size:var(--fs-lg);font-weight:600}
+.score-card .s{font-size:var(--fs-sm);color:var(--on-brand-3);margin-top:var(--sp-2)}
+.info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3) var(--sp-8)}
+@media(max-width:1180px){.entry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-card{flex-wrap:wrap}.hero-card .hm{margin-left:0}}
+
+
+/* 学生端扩展 */
+.input-row{display:flex;align-items:center;gap:var(--sp-4);padding:var(--sp-3) 0;border-bottom:1px solid var(--line-soft)}
+.input-row label{width:120px;flex:none;font-size:var(--fs-sm);color:var(--ink-2)}
+.input-row .input{flex:1}
+.stars{color:var(--gold);font-size:24px;letter-spacing:6px;line-height:1}
+.photo-ph{height:120px;border-radius:var(--radius);background:var(--bg);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:var(--fs-xs)}
+.radio-row{display:flex;gap:var(--sp-6);align-items:center;flex-wrap:wrap;padding:var(--sp-2) 0}
+.radio-row label{display:flex;align-items:center;gap:var(--sp-2);font-size:var(--fs-sm);color:var(--ink-2)}
+.student-line .nm{font-weight:600}
+@media(max-width:1180px){.input-row label{width:100px}}
+/* 满意度测评星级交互 */
+.stars .star{font-size:26px;color:var(--line);cursor:pointer;line-height:1;transition:color .16s}
+.stars .star.on{color:var(--gold)}
