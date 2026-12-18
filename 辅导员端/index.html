@@ -44,7 +44,7 @@
   <section class="login-panel">
     <h1>登录</h1><p class="login-hint">宿迁学院 · 信息工程学院</p>
     <div class="identity-chip"><svg aria-hidden="true" class="icon"><use href="#i-chat"/></svg><span>辅导员</span></div>
-    <div class="field"><label for="loginAccount">工号</label><input id="loginAccount" class="input" value="F20260001"></div>
+    <div class="field"><label for="loginAccount">手机号</label><input id="loginAccount" class="input" type="tel" inputmode="numeric" name="phone" autocomplete="tel" spellcheck="false" value="13800138000"></div>
     <div class="field"><label for="loginPwd">密码</label><input id="loginPwd" class="input" type="password" value="123456"></div>
     <div class="login-actions"><button class="btn-primary btn-block" data-action="login">进入工作空间</button><button class="btn-ghost btn-block" style="margin-top:var(--sp-3)" data-action="back">返回统一入口</button></div>
   </section>
@@ -54,27 +54,17 @@
     <div class="side-brand"><img src="../assets/img/logo.jpg" alt="院徽"><span class="brand-word"><strong>宿导云</strong><small>宿舍导师制线上办公平台</small></span></div>
     <nav class="side-nav">
 <div class="nav-group"><div class="nav-title">总览</div>
-<button class="nav-item" data-nav="home"><svg aria-hidden="true" class="icon"><use href="#i-grid"/></svg><span>首页</span></button>
-<button class="nav-item" data-nav="workbench"><svg aria-hidden="true" class="icon"><use href="#i-task"/></svg><span>工作台</span></button></div>
-<div class="nav-group"><div class="nav-title">导师与台账</div>
+<button class="nav-item" data-nav="home"><svg aria-hidden="true" class="icon"><use href="#i-grid"/></svg><span>首页</span></button></div>
+<div class="nav-group"><div class="nav-title">工作台</div>
 <button class="nav-item" data-nav="mentors"><svg aria-hidden="true" class="icon"><use href="#i-users"/></svg><span>导师管理</span></button>
-<button class="nav-item" data-nav="mentorDetail"><svg aria-hidden="true" class="icon"><use href="#i-info"/></svg><span>导师详情</span></button>
-<button class="nav-item" data-nav="tasks"><svg aria-hidden="true" class="icon"><use href="#i-task"/></svg><span>任务监控</span></button>
-<button class="nav-item" data-nav="assessment"><svg aria-hidden="true" class="icon"><use href="#i-award"/></svg><span>考核管理</span></button></div>
-<div class="nav-group"><div class="nav-title">评价与预警</div>
+<button class="nav-item" data-nav="assessment"><svg aria-hidden="true" class="icon"><use href="#i-award"/></svg><span>考核管理</span></button>
 <button class="nav-item" data-nav="evaluation"><svg aria-hidden="true" class="icon"><use href="#i-star"/></svg><span>评价汇总</span></button>
-<button class="nav-item" data-nav="warning"><svg aria-hidden="true" class="icon"><use href="#i-alert"/></svg><span>预警处理</span></button>
-<button class="nav-item" data-nav="search"><svg aria-hidden="true" class="icon"><use href="#i-search"/></svg><span>搜索结果</span></button></div>
-<div class="nav-group"><div class="nav-title">信息与我的</div>
+<button class="nav-item" data-nav="search"><svg aria-hidden="true" class="icon"><use href="#i-search"/></svg><span>学生查询</span></button>
+<button class="nav-item" data-nav="materials"><svg aria-hidden="true" class="icon"><use href="#i-file"/></svg><span>材料初审</span></button></div>
+<div class="nav-group"><div class="nav-title">我的</div>
 <button class="nav-item" data-nav="messages"><svg aria-hidden="true" class="icon"><use href="#i-mail"/></svg><span>消息中心</span></button>
-<button class="nav-item" data-nav="messageDetail"><svg aria-hidden="true" class="icon"><use href="#i-mail"/></svg><span>消息详情</span></button>
-<button class="nav-item" data-nav="profile"><svg aria-hidden="true" class="icon"><use href="#i-users"/></svg><span>我的</span></button>
-<button class="nav-item" data-nav="personal"><svg aria-hidden="true" class="icon"><use href="#i-info"/></svg><span>个人信息</span></button>
-<button class="nav-item" data-nav="settings"><svg aria-hidden="true" class="icon"><use href="#i-settings"/></svg><span>设置</span></button>
-<button class="nav-item" data-nav="password"><svg aria-hidden="true" class="icon"><use href="#i-shield"/></svg><span>修改密码</span></button>
-<button class="nav-item" data-nav="feedback"><svg aria-hidden="true" class="icon"><use href="#i-chat"/></svg><span>意见箱</span></button>
 <button class="nav-item" data-nav="problem"><svg aria-hidden="true" class="icon"><use href="#i-alert"/></svg><span>问题反馈</span></button>
-<button class="nav-item" data-nav="about"><svg aria-hidden="true" class="icon"><use href="#i-info"/></svg><span>关于宿导云</span></button></div></nav>
+<button class="nav-item" data-nav="settings"><svg aria-hidden="true" class="icon"><use href="#i-settings"/></svg><span>设置</span></button></div></nav>
     <div class="side-user"><span class="avatar avatar-lg">李</span><span class="side-user-meta"><strong>李老师</strong><small>辅导员 · F20260001</small></span></div>
   </aside>
   <div class="main">
@@ -141,7 +131,7 @@
 <div class="panel"><div class="panel-body" style="display:flex;align-items:center;gap:var(--sp-6)"><span class="avatar" style="width:72px;height:72px;font-size:var(--fs-md)">王</span><div><h2 style="font-size:var(--fs-xl);font-weight:600">王建国</h2><p style="font-size:var(--fs-sm);color:var(--muted);margin-top:var(--sp-2)">讲师，工号 T20260815，物联网工程系</p></div></div></div>
 <div class="grid g4" style="margin-bottom:var(--sp-4)"><div class="metric"><div class="label">负责班级</div><div class="value">1</div><div class="note">物联网工程（华为班）</div></div><div class="metric"><div class="label">宿舍/学生</div><div class="value">6 / 24</div><div class="note">与教师端一致</div></div><div class="metric"><div class="label">本月完成率</div><div class="value">100%</div><div class="note">12 / 12</div></div><div class="metric"><div class="label">评价均分</div><div class="value">4.8</div><div class="note">23 份答卷</div></div></div>
 <div class="panel"><div class="panel-head"><h2>月度记录</h2></div><div class="table-wrap"><table><thead><tr><th>月份</th><th>任务</th><th class="num">完成</th><th>留痕</th><th>状态</th></tr></thead><tbody><tr><td>12 月</td><td>宿舍安全走访</td><td class="num">12 / 12</td><td>8 份</td><td><span class="tag green">已完成</span></td></tr><tr><td>11 月</td><td>宿舍卫生检查</td><td class="num">12 / 12</td><td>12 份</td><td><span class="tag green">已完成</span></td></tr><tr><td>10 月</td><td>谈心谈话</td><td class="num">12 / 12</td><td>10 份</td><td><span class="tag green">已完成</span></td></tr></tbody></table></div></div>
-<div class="panel"><div class="panel-head"><h2>抽评与评价</h2></div><div class="panel-body"><div class="info-grid"><div class="setting-line"><div class="left">学院抽评</div><div class="right" style="width:auto">9 / 10</div></div><div class="setting-line"><div class="left">学生评价折算</div><div class="right" style="width:auto">28 / 30</div></div><div class="setting-line"><div class="left">评价均分</div><div class="right" style="width:auto">4.8</div></div><div class="setting-line"><div class="left">答卷数</div><div class="right" style="width:auto">23</div></div></div></div></div>
+
 </section>
 <section class="view" data-view="tasks"><div class="page-head"><div><h1>任务监控</h1></div></div>
 <div class="grid g4" style="margin-bottom:var(--sp-4)"><div class="metric"><div class="label">进行中</div><div class="value">2</div><div class="note">12 月</div></div><div class="metric"><div class="label">已完成</div><div class="value">1</div><div class="note">11 月</div></div><div class="metric"><div class="label">本月完成率</div><div class="value">75%</div><div class="note">9 / 12 位导师</div></div><div class="metric"><div class="label">逾期</div><div class="value">1</div><div class="note">陈立新</div></div></div>
@@ -181,7 +171,7 @@
 <tr><td>满意度测评截止通知</td><td>系统公告</td><td>12-04 10:20</td><td><span class="tag grey">已读</span></td><td><button class="link-btn" data-nav="messageDetail">查看</button></td></tr>
 </tbody></table></div></div></section>
 <section class="view" data-view="messageDetail"><div class="page-head"><div><h1>消息详情</h1></div></div><div class="panel"><div class="panel-head"><h2>张明远连续 2 个月未完成走访</h2></div><div class="panel-body"><div style="font-size:var(--fs-xs);color:var(--faint);margin-bottom:var(--sp-5)">预警通知 · 12-06 08:20</div><p style="font-size:var(--fs-sm);line-height:1.9;color:var(--muted)">张明远导师 10 月、11 月连续两个月未完成宿舍走访任务，当前完成率 42%，请尽快约谈并督促整改。</p><div class="info-grid" style="margin-top:var(--sp-6)"><div class="setting-line"><div class="left">关联对象</div><div class="right" style="width:auto">张明远 · T20260819</div></div><div class="setting-line"><div class="left">所属班级</div><div class="right" style="width:auto">网工 1 班</div></div></div><div style="margin-top:var(--sp-6);display:flex;gap:var(--sp-2)"><button class="btn-ghost" data-nav="messages">返回</button><button class="btn-ghost primary-tint" data-nav="warning">处理预警</button></div></div></div></section>
-<section class="view" data-view="search"><div class="page-head"><div><h1>搜索结果</h1></div></div><div class="panel"><div class="panel-head"><h2>班级 / 学生 / 导师 / 功能</h2></div><div class="filter-row"><input class="input search-local" value="物联" placeholder="搜索班级 / 学生 / 导师 / 功能"><button class="btn-ghost">搜索</button></div><div class="panel-body"><h3 style="font-size:var(--fs-sm);font-weight:600;margin-bottom:var(--sp-3)">班级</h3><div class="table-wrap"><table><tbody><tr><td>物联网工程（华为班）</td><td>50 人</td><td><button class="link-btn" data-nav="home">查看</button></td></tr></tbody></table></div><h3 style="font-size:var(--fs-sm);font-weight:600;margin:var(--sp-6) 0 var(--sp-3)">导师</h3><div class="table-wrap"><table><tbody><tr><td>王建国 · T20260815</td><td>物联网工程（华为班）</td><td><button class="link-btn" data-nav="mentorDetail">查看</button></td></tr></tbody></table></div><h3 style="font-size:var(--fs-sm);font-weight:600;margin:var(--sp-6) 0 var(--sp-3)">学生</h3><div class="table-wrap"><table><tbody><tr><td>蒋烨 · 20260313114</td><td>18 号楼 515 1号床</td><td><button class="link-btn" data-nav="home">查看</button></td></tr></tbody></table></div></div></div></section>
+<section class="view" data-view="search"><div class="page-head"><div><h1>学生查询</h1></div></div><div class="panel"><div class="panel-head"><h2>学生列表</h2><span class="sub">共 248 人 · 本页 6 人</span></div><div class="filter-row"><input class="input search-local" placeholder="搜索姓名或学号"><span class="spacer"></span><button class="btn-ghost">查询</button></div><div class="table-wrap"><table class="tbl-even"><colgroup><col style="width:20%"><col style="width:20%"><col style="width:20%"><col style="width:20%"><col style="width:20%"></colgroup><thead><tr><th>姓名</th><th>学号</th><th>专业班级</th><th>宿舍床位</th><th>操作</th></tr></thead><tbody><tr><td>蒋烨</td><td>20260313114</td><td>18号楼 515 1号床</td><td>物联网工程（华为班）</td><td><button class="link-btn" data-action="student-detail" data-student="20260313114">详情</button></td></tr><tr><td>刘子涵</td><td>20260313115</td><td>18号楼 515 2号床</td><td>物联网工程（华为班）</td><td><button class="link-btn" data-action="student-detail" data-student="20260313115">详情</button></td></tr><tr><td>王浩然</td><td>20260313116</td><td>18号楼 515 3号床</td><td>物联网工程（华为班）</td><td><button class="link-btn" data-action="student-detail" data-student="20260313116">详情</button></td></tr><tr><td>陈静怡</td><td>20260313117</td><td>18号楼 515 4号床</td><td>物联网工程（华为班）</td><td><button class="link-btn" data-action="student-detail" data-student="20260313117">详情</button></td></tr><tr><td>李明</td><td>20260321045</td><td>17号楼 302 1号床</td><td>物联网工程（华为班）</td><td><button class="link-btn" data-action="student-detail" data-student="20260321045">详情</button></td></tr><tr><td>王芳</td><td>20260322018</td><td>17号楼 305 2号床</td><td>物联网工程（华为班）</td><td><button class="link-btn" data-action="student-detail" data-student="20260322018">详情</button></td></tr></tbody></table></div></div></section>
 <section class="view" data-view="profile"><div class="page-head"><div><h1>我的</h1></div></div>
 <div class="panel"><div class="panel-body" style="display:flex;align-items:center;gap:var(--sp-5)"><span class="avatar" style="width:56px;height:56px;font-size:var(--fs-md)">李</span><div><h2 style="font-size:var(--fs-lg);font-weight:600">李老师</h2><p style="font-size:var(--fs-sm);color:var(--muted);margin-top:var(--sp-1)">工号 F20260001，学生工作办公室</p></div></div></div>
 <div class="grid g4" style="margin-bottom:var(--sp-4)"><div class="metric"><div class="label">负责班级</div><div class="value">5</div><div class="note">248 名学生</div></div><div class="metric"><div class="label">间宿舍</div><div class="value">62</div><div class="note">4 人/间</div></div><div class="metric"><div class="label">对接导师</div><div class="value">12</div><div class="note">9 位已完成</div></div><div class="metric"><div class="label">有效答卷</div><div class="value">196</div><div class="note">参与率 79%</div></div></div>
@@ -196,9 +186,8 @@
 <div class="setting-line"><div class="left">数据范围</div><div class="right" style="width:auto">负责 5 个班 · 248 名学生</div></div>
 </div></div></div></section>
 <section class="view" data-view="settings"><div class="page-head"><div><h1>设置</h1></div></div>
-<div class="panel"><div class="panel-head"><h2>账号与安全</h2></div><div class="panel-body"><div class="setting-line"><div class="left">修改密码</div><div class="right" style="width:auto"><button class="link-btn" data-nav="password">进入</button></div></div><div class="setting-line"><div class="left">手机号绑定</div><div class="right" style="width:auto">138****8000</div></div><div class="setting-line"><div class="left">微信绑定</div><div class="right" style="width:auto">已绑定</div></div></div></div>
-<div class="panel"><div class="panel-head"><h2>偏好设置</h2></div><div class="panel-body"><div class="setting-line"><div class="left">消息通知</div><div class="right"><label class="switch"><input type="checkbox" checked><i></i></label></div></div><div class="setting-line"><div class="left">隐私设置</div><div class="right"><label class="switch"><input type="checkbox" checked><i></i></label></div></div></div></div>
-<div class="panel"><div class="panel-head"><h2>帮助与支持</h2></div><div class="panel-body"><div class="setting-line"><div class="left">意见箱</div><div class="right" style="width:auto"><button class="link-btn" data-nav="feedback">进入</button></div></div><div class="setting-line"><div class="left">问题反馈</div><div class="right" style="width:auto"><button class="link-btn" data-nav="problem">进入</button></div></div><div class="setting-line"><div class="left">关于宿导云</div><div class="right" style="width:auto"><button class="link-btn" data-nav="about">进入</button></div></div></div></div></section>
+<div class="panel"><div class="panel-head"><h2>账号安全</h2></div><div class="panel-body"><div class="setting-line"><div class="left">修改密码</div><div class="right" style="width:auto"><button class="link-btn" data-nav="password">进入</button></div></div><div class="setting-line"><div class="left">手机号绑定</div><div class="right" style="width:auto">138****8000</div></div><div class="setting-line"><div class="left">微信绑定</div><div class="right" style="width:auto">已绑定</div></div></div></div>
+<div class="panel"><div class="panel-head"><h2>帮助支持</h2></div><div class="panel-body"><div class="setting-line"><div class="left">问题反馈</div><div class="right" style="width:auto"><button class="link-btn" data-nav="problem">进入</button></div></div><div class="setting-line"><div class="left">关于宿导云</div><div class="right" style="width:auto"><button class="link-btn" data-nav="about">进入</button></div></div></div></div></section>
 <section class="view" data-view="password"><div class="page-head"><div><h1>修改密码</h1></div></div>
 <div class="panel"><div class="panel-head"><h2>账号安全</h2></div><div class="panel-body">
 <div class="input-row"><label>当前密码</label><input class="input" type="password" placeholder="请输入当前密码"></div>
@@ -208,18 +197,73 @@
 <div class="panel"><div class="panel-head"><h2>账号信息</h2></div><div class="panel-body"><div class="info-grid"><div class="setting-line"><div class="left">登录账号</div><div class="right" style="width:auto">F20260001</div></div><div class="setting-line"><div class="left">手机号</div><div class="right" style="width:auto">138****8000</div></div><div class="setting-line"><div class="left">上次修改</div><div class="right" style="width:auto">2026-09-01</div></div></div></div></div>
 <div style="display:flex;gap:var(--sp-2)"><button class="btn-primary" data-action="toast">保存修改</button><button class="btn-ghost" data-nav="settings">返回</button></div>
 </section>
+        <section class="view" data-view="materials">
+          <div class="page-head"><div><h1>材料初审</h1></div><div class="head-actions"><button class="btn-ghost" data-action="toast">批量通过</button></div></div>
+          <div class="panel">
+            <div class="tabs" data-tabgroup="matTabs"><button class="tab active" data-tab="pending">待审核 12</button><button class="tab" data-tab="passed">已通过 186</button><button class="tab" data-tab="rejected">已驳回 4</button></div>
+            <div data-tabpanel="pending">
+              <div class="filter-row"><input class="input search-local" placeholder="搜索导师或材料名称"><select class="select"><option>全部宿舍楼</option><option>18 号楼</option><option>17 号楼</option></select><span class="spacer"></span><button class="btn-ghost">查询</button></div>
+              <div class="table-wrap"><table><thead><tr><th>提交人</th><th>材料名称</th><th>关联任务</th><th>宿舍</th><th>提交时间</th><th>质量评分</th><th>操作</th></tr></thead><tbody>
+                <tr><td>王建国</td><td>515 宿舍走访记录</td><td>12 月宿舍安全走访</td><td>18号楼 515</td><td>12-06 15:12</td><td class="num">9.2</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+                <tr><td>刘晓峰</td><td>学生谈心谈话记录</td><td>期末学业困难学生谈话</td><td>17号楼 302</td><td>12-06 14:36</td><td class="num">8.6</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+                <tr><td>陈立新</td><td>宿舍安全现场照片</td><td>12 月宿舍安全走访</td><td>18号楼 602</td><td>12-06 11:20</td><td class="num">7.8</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+                <tr><td>赵文华</td><td>育人活动签到表</td><td>大学生活适应主题活动</td><td>无</td><td>12-05 18:04</td><td class="num">9.0</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+                <tr><td>孙浩然</td><td>宿舍走访小结</td><td>11 月宿舍卫生检查</td><td>16号楼 411</td><td>12-05 09:41</td><td class="num">6.9</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+              </tbody></table></div>
+              <div class="pager">共 12 条<button>1</button><button class="active">2</button><button>下一页</button></div>
+            </div>
+            <div data-tabpanel="passed" class="hidden"><div class="empty">已通过材料 186 份</div></div>
+            <div data-tabpanel="rejected" class="hidden"><div class="empty">已驳回材料 4 份</div></div>
+          </div>
+        </section>
+<section class="view" data-view="materialReview"><div class="page-head"><div><h1>材料审核详情</h1></div></div>
+<div class="panel"><div class="panel-head"><h2>提交材料</h2><span class="sub" id="rvStage">初审</span></div><div class="panel-body">
+<div class="info-grid">
+<div class="setting-line"><div class="left">提交人</div><div class="right" style="width:auto" id="rvSubmitter">王建国</div></div>
+<div class="setting-line"><div class="left">材料名称</div><div class="right" style="width:auto" id="rvName">515 宿舍走访记录</div></div>
+<div class="setting-line"><div class="left">关联任务</div><div class="right" style="width:auto" id="rvTask">12 月宿舍安全走访</div></div>
+<div class="setting-line"><div class="left">宿舍</div><div class="right" style="width:auto" id="rvDorm">18号楼 515</div></div>
+<div class="setting-line"><div class="left">提交时间</div><div class="right" style="width:auto" id="rvTime">12-06 15:12</div></div>
+<div class="setting-line"><div class="left">质量评分</div><div class="right" style="width:auto" id="rvScore">9.2</div></div>
+</div>
+<div class="panel" style="margin-top:var(--sp-6);box-shadow:none"><div class="panel-head"><h2>材料内容预览</h2></div><div class="panel-body" id="rvContent" style="font-size:var(--fs-sm);line-height:1.9;color:var(--muted);min-height:120px">12 月 6 日到访 18 号楼 515 宿舍，四人均在宿舍，用电与消防情况正常，已记录走访情况并拍摄现场照片。</div></div>
+<div style="display:flex;gap:var(--sp-2);margin-top:var(--sp-6)"><button class="btn-primary" data-action="review-pass">通过初审</button><button class="btn-ghost" data-action="toast">驳回</button><button class="btn-ghost" data-nav="materials">返回列表</button></div>
+</div></div></section>
+<section class="view" data-view="studentDetail"><div class="page-head"><div><h1>学生详情</h1></div></div>
+<div class="panel"><div class="panel-body" style="display:flex;gap:var(--sp-8);align-items:flex-start"><img id="sdPortrait" class="portrait" src="../assets/img/student-portrait.jpg" alt="学生证件照" width="120" height="168"><div id="sdLetter" class="portrait portrait-letter hidden" aria-hidden="true">蒋</div><div style="flex:1"><h2 id="sdName" style="font-size:var(--fs-lg);font-weight:600;margin-bottom:var(--sp-1)">蒋烨</h2><p id="sdMajor" style="font-size:var(--fs-sm);color:var(--muted);margin-bottom:var(--sp-5)">物联网工程（华为班）</p><div class="info-grid">
+<div class="setting-line"><div class="left">学号</div><div class="right" id="sdSid" style="width:auto">20260313114</div></div>
+<div class="setting-line"><div class="left">籍贯</div><div class="right" id="sdFrom" style="width:auto">江苏常州</div></div>
+<div class="setting-line"><div class="left">宿舍床位</div><div class="right" id="sdDorm" style="width:auto">18号楼 515 1号床</div></div>
+<div class="setting-line"><div class="left">类型</div><div class="right" id="sdTag" style="width:auto"><span class="tag red">家庭经济困难</span></div></div>
+</div></div></div></div>
+<div class="panel"><div class="panel-head"><h2>综合信息</h2><span class="sub">个人 · 班级 · 导师</span></div><div class="panel-body"><div class="info-grid">
+<div class="setting-line"><div class="left">任职情况</div><div class="right" id="sdDuty" style="width:auto">团支书、辅导员助理</div></div>
+<div class="setting-line"><div class="left">联系方式</div><div class="right" id="sdPhone" style="width:auto">15189724802</div></div>
+<div class="setting-line"><div class="left">政治面貌</div><div class="right" id="sdPolitics" style="width:auto">共青团员</div></div>
+<div class="setting-line"><div class="left">辅导员姓名</div><div class="right" id="sdCounselor" style="width:auto">李老师</div></div>
+<div class="setting-line"><div class="left">兴趣爱好</div><div class="right" id="sdHobby" style="width:auto">打乒乓球</div></div>
+<div class="setting-line"><div class="left">宿舍导师</div><div class="right" id="sdMentor" style="width:auto">王建国</div></div>
+</div></div></div>
+<div class="panel"><div class="panel-head"><h2>学期成绩</h2><span class="sub">26-27 学年第一学期</span></div><div class="panel-body"><div class="info-grid">
+<div class="setting-line"><div class="left">高等数学</div><div class="right" id="sdG1" style="width:auto">86 · 3.6</div></div>
+<div class="setting-line"><div class="left">大学物理</div><div class="right" id="sdG2" style="width:auto">82 · 3.2</div></div>
+<div class="setting-line"><div class="left">程序设计</div><div class="right" id="sdG3" style="width:auto">91 · 4.1</div></div>
+<div class="setting-line"><div class="left">英语</div><div class="right" id="sdG4" style="width:auto">78 · 2.8</div></div>
+<div class="setting-line"><div class="left">线性代数</div><div class="right" id="sdG5" style="width:auto">85 · 3.5</div></div>
+<div class="setting-line"><div class="left">平均学分绩点</div><div class="right" id="sdGpa" style="width:auto">3.64</div></div>
+</div></div></div>
+<div class="panel"><div class="panel-head"><h2>累计情况</h2></div><div class="panel-body"><div class="info-grid">
+<div class="setting-line"><div class="left">累计绩点</div><div class="right" id="sdCum" style="width:auto">3.42</div></div>
+<div class="setting-line"><div class="left">专业排名</div><div class="right" id="sdRank" style="width:auto">12 / 38</div></div>
+</div></div></div>
+<div style="margin-top:var(--sp-4)"><button class="btn-ghost" data-nav="search">返回学生查询</button></div>
+</section>
 <section class="view" data-view="about"><div class="page-head"><div><h1>关于宿导云</h1></div></div><div class="panel"><div class="about-hero" style="flex-direction:column;text-align:center;padding:var(--sp-10) 0"><img src="../assets/img/logo.jpg" alt="院徽"><h2 style="margin-top:var(--sp-4)">宿导云</h2><p>宿舍导师制线上办公平台</p></div><div class="panel-body">
 <div class="setting-line"><div class="left">版本号</div><div class="right" style="width:auto">v1.0.0</div></div>
 <div class="setting-line"><div class="left">发布单位</div><div class="right" style="width:auto">宿迁学院，信息工程学院</div></div>
 <div class="setting-line"><div class="left">设计者</div><div class="right" style="width:auto">蒋烨</div></div>
 <div class="setting-line"><div class="left">更新时间</div><div class="right" style="width:auto">2026-12-06</div></div>
 <div class="setting-group" style="margin-top:var(--sp-8)"><h2>协议与支持</h2><div class="setting-line"><div class="left">用户协议</div><div class="right" style="width:auto"><svg aria-hidden="true" class="icon sm"><use href="#i-chevron"/></svg></div></div><div class="setting-line"><div class="left">隐私政策</div><div class="right" style="width:auto"><svg aria-hidden="true" class="icon sm"><use href="#i-chevron"/></svg></div></div></div></div></div></section>
-<section class="view" data-view="feedback"><div class="page-head"><div><h1>意见箱</h1></div><div class="head-actions"><button class="btn-primary" data-action="toast">提交意见</button></div></div>
-<div class="grid g3" style="margin-bottom:var(--sp-4)"><div class="metric"><div class="label">本月意见</div><div class="value">6</div><div class="note">学生提交</div></div><div class="metric"><div class="label">已采纳</div><div class="value">4</div><div class="note">本月</div></div><div class="metric"><div class="label">待处理</div><div class="value">2</div><div class="note">本月</div></div></div>
-<div class="panel"><div class="panel-head"><h2>意见列表</h2></div><div class="table-wrap"><table><thead><tr><th>编号</th><th>来源</th><th>内容</th><th>时间</th><th>状态</th></tr></thead><tbody>
-<tr><td>YJ-1206</td><td>学生</td><td>希望增加宿舍报修入口</td><td>12-06 10:12</td><td><span class="tag orange">待处理</span></td></tr>
-<tr><td>YJ-1204</td><td>导师</td><td>希望支持批量导出留痕</td><td>12-04 09:18</td><td><span class="tag green">已采纳</span></td></tr>
-</tbody></table></div></div></section>
 <section class="view" data-view="problem"><div class="page-head"><div><h1>问题反馈</h1></div></div>
 <div class="panel"><div class="panel-head"><h2>提交问题</h2></div><div class="panel-body">
 <div class="field"><label>问题分类</label><select class="input"><option>数据问题</option><option>功能问题</option><option>其他</option></select></div>

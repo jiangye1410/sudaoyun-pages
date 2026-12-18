@@ -79,7 +79,7 @@
       <div class="nav-group">
         <div class="nav-title">业务管理</div>
         <button class="nav-item" data-nav="tasks"><svg aria-hidden="true" class="icon"><use href="#i-task"/></svg><span>任务管理</span></button>
-        <button class="nav-item" data-nav="materials"><svg aria-hidden="true" class="icon"><use href="#i-file"/></svg><span>材料审核</span></button>
+        <button class="nav-item" data-nav="materials"><svg aria-hidden="true" class="icon"><use href="#i-file"/></svg><span>材料终审</span></button>
         <button class="nav-item" data-nav="evaluation"><svg aria-hidden="true" class="icon"><use href="#i-star"/></svg><span>评价汇总</span></button>
         <button class="nav-item" data-nav="assessment"><svg aria-hidden="true" class="icon"><use href="#i-award"/></svg><span>考核管理</span></button>
         <button class="nav-item" data-nav="warning"><svg aria-hidden="true" class="icon"><use href="#i-alert"/></svg><span>预警中心</span></button>
@@ -349,17 +349,17 @@
 
         <!-- 材料审核 -->
         <section class="view" data-view="materials">
-          <div class="page-head"><div><h1>材料审核</h1></div><div class="head-actions"><button class="btn-ghost" data-action="toast">批量通过</button></div></div>
+          <div class="page-head"><div><h1>材料终审</h1></div><div class="head-actions"><button class="btn-ghost" data-action="toast">批量终审通过</button></div></div>
           <div class="panel">
             <div class="tabs" data-tabgroup="matTabs"><button class="tab active" data-tab="pending">待审核 12</button><button class="tab" data-tab="passed">已通过 186</button><button class="tab" data-tab="rejected">已驳回 4</button></div>
             <div data-tabpanel="pending">
               <div class="filter-row"><input class="input search-local" placeholder="搜索导师或材料名称"><select class="select"><option>全部宿舍楼</option><option>18 号楼</option><option>17 号楼</option></select><span class="spacer"></span><button class="btn-ghost">查询</button></div>
               <div class="table-wrap"><table><thead><tr><th>提交人</th><th>材料名称</th><th>关联任务</th><th>宿舍</th><th>提交时间</th><th>质量评分</th><th>操作</th></tr></thead><tbody>
-                <tr><td>王建国</td><td>515 宿舍走访记录</td><td>12 月宿舍安全走访</td><td>18号楼 515</td><td>12-06 15:12</td><td class="num">9.2</td><td><button class="link-btn" data-action="toast">通过</button><button class="link-btn" data-modal="detail">预览</button></td></tr>
-                <tr><td>刘晓峰</td><td>学生谈心谈话记录</td><td>期末学业困难学生谈话</td><td>17号楼 302</td><td>12-06 14:36</td><td class="num">8.6</td><td><button class="link-btn" data-action="toast">通过</button><button class="link-btn" data-modal="detail">预览</button></td></tr>
-                <tr><td>陈立新</td><td>宿舍安全现场照片</td><td>12 月宿舍安全走访</td><td>18号楼 602</td><td>12-06 11:20</td><td class="num">7.8</td><td><button class="link-btn" data-action="toast">通过</button><button class="link-btn" data-modal="detail">预览</button></td></tr>
-                <tr><td>赵文华</td><td>育人活动签到表</td><td>大学生活适应主题活动</td><td>无</td><td>12-05 18:04</td><td class="num">9.0</td><td><button class="link-btn" data-action="toast">通过</button><button class="link-btn" data-modal="detail">预览</button></td></tr>
-                <tr><td>孙浩然</td><td>宿舍走访小结</td><td>11 月宿舍卫生检查</td><td>16号楼 411</td><td>12-05 09:41</td><td class="num">6.9</td><td><button class="link-btn" data-action="toast">通过</button><button class="link-btn" data-modal="detail">预览</button></td></tr>
+                <tr><td>王建国</td><td>515 宿舍走访记录</td><td>12 月宿舍安全走访</td><td>18号楼 515</td><td>12-06 15:12</td><td class="num">9.2</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+                <tr><td>刘晓峰</td><td>学生谈心谈话记录</td><td>期末学业困难学生谈话</td><td>17号楼 302</td><td>12-06 14:36</td><td class="num">8.6</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+                <tr><td>陈立新</td><td>宿舍安全现场照片</td><td>12 月宿舍安全走访</td><td>18号楼 602</td><td>12-06 11:20</td><td class="num">7.8</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+                <tr><td>赵文华</td><td>育人活动签到表</td><td>大学生活适应主题活动</td><td>无</td><td>12-05 18:04</td><td class="num">9.0</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
+                <tr><td>孙浩然</td><td>宿舍走访小结</td><td>11 月宿舍卫生检查</td><td>16号楼 411</td><td>12-05 09:41</td><td class="num">6.9</td><td><button class="link-btn" data-action="review-material">审核</button></td></tr>
               </tbody></table></div>
               <div class="pager">共 12 条<button>1</button><button class="active">2</button><button>下一页</button></div>
             </div>
@@ -367,6 +367,20 @@
             <div data-tabpanel="rejected" class="hidden"><div class="empty">已驳回材料 4 份</div></div>
           </div>
         </section>
+        <section class="view" data-view="materialReview"><div class="page-head"><div><h1>材料终审详情</h1></div></div>
+<div class="panel"><div class="panel-head"><h2>提交材料</h2><span class="sub">终审 · 学院层面</span></div><div class="panel-body">
+<div class="info-grid">
+<div class="setting-line"><div class="left">提交人</div><div class="right" style="width:auto" id="rvSubmitter">王建国</div></div>
+<div class="setting-line"><div class="left">材料名称</div><div class="right" style="width:auto" id="rvName">515 宿舍走访记录</div></div>
+<div class="setting-line"><div class="left">关联任务</div><div class="right" style="width:auto" id="rvTask">12 月宿舍安全走访</div></div>
+<div class="setting-line"><div class="left">宿舍</div><div class="right" style="width:auto" id="rvDorm">18号楼 515</div></div>
+<div class="setting-line"><div class="left">提交时间</div><div class="right" style="width:auto" id="rvTime">12-06 15:12</div></div>
+<div class="setting-line"><div class="left">质量评分</div><div class="right" style="width:auto" id="rvScore">9.2</div></div>
+</div>
+<div class="panel" style="margin-top:var(--sp-6);box-shadow:none"><div class="panel-head"><h2>材料内容预览</h2></div><div class="panel-body" style="font-size:var(--fs-sm);line-height:1.9;color:var(--muted);min-height:120px">12 月 6 日到访 18 号楼 515 宿舍，四人均在宿舍，用电与消防情况正常，已记录走访情况并拍摄现场照片。</div></div>
+<div style="display:flex;gap:var(--sp-2);margin-top:var(--sp-6)"><button class="btn-primary" data-action="toast">通过终审</button><button class="btn-ghost" data-action="toast">驳回</button><button class="btn-ghost" data-nav="materials">返回列表</button></div>
+</div></div></section>
+
 
         <!-- 评价汇总 -->
         <section class="view" data-view="evaluation">

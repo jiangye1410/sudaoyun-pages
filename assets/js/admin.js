@@ -58,6 +58,7 @@
     if(t.closest('[data-action="back"]')){window.location.href='../index.html';return}
     if(t.closest('[data-action="login"]')){$('#loginView').classList.add('hidden');$('#appView').classList.remove('hidden');navigate('dashboard');return}
     if(t.closest('[data-action="logout"]')){$('#appView').classList.add('hidden');$('#loginView').classList.remove('hidden');closeModal();return}
+        var rv=t.closest('[data-action="review-material"]');if(rv){var tr=rv.closest('tr'),tds=tr?tr.querySelectorAll('td'):[];function st(i){return tds[i]?tds[i].textContent.trim():''}var q=s=>document.querySelector(s);if(q('#rvSubmitter'))q('#rvSubmitter').textContent=st(0);if(q('#rvName'))q('#rvName').textContent=st(1);if(q('#rvTask'))q('#rvTask').textContent=st(2);if(q('#rvDorm'))q('#rvDorm').textContent=st(3);if(q('#rvTime'))q('#rvTime').textContent=st(4);if(q('#rvScore'))q('#rvScore').textContent=st(5);navigate('materialReview');return}
     var nav=t.closest('[data-nav]');if(nav){navigate(nav.dataset.nav);return}
     var modal=t.closest('[data-modal]');if(modal){openModal(modal.dataset.modal,t.closest('tr'));return}
     if(t.closest('[data-action="close-modal"]')){closeModal();return}
