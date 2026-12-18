@@ -1,1 +1,6 @@
 /* 本端无额外样式，全部复用 base.css */
+/* 表格与卡片边界留白，等宽居中 */
+.panel>.table-wrap{padding:0 var(--sp-6) var(--sp-2)}
+table.tbl-even{table-layout:fixed}
+table.tbl-even th,table.tbl-even td{text-align:center;padding-left:var(--sp-2);padding-right:var(--sp-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+table.tbl-even th:first-child,table.tbl-even td:first-child{text-align:left;padding-left:var(--sp-4)}

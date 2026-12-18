@@ -1,6 +1,6 @@
 (function(){
   var state={role:'admin',view:'dashboard'};
-  var labels={dashboard:'数据总览',users:'用户管理',roles:'角色权限',org:'组织架构',tasks:'任务管理',materials:'材料审核',evaluation:'评价汇总',assessment:'考核管理',warning:'预警中心',notice:'消息公告',feedback:'意见反馈',satisfaction:'满意度测评',settings:'系统设置',logs:'操作日志',about:'关于宿导云',dormbuild:'宿舍楼管理',classmgr:'班级管理',questionnaire:'问卷管理',reports:'报表中心',backup:'数据备份',approval:'审批流程'};
+  var labels={dashboard:'数据总览',users:'用户管理',roles:'角色权限',org:'组织架构',tasks:'任务管理',materials:'材料终审',evaluation:'满意度测评汇总',assessment:'考核管理',warning:'预警中心',notice:'消息公告',feedback:'意见反馈',settings:'系统设置',logs:'操作日志',about:'关于宿导云',dormbuild:'宿舍楼管理',classmgr:'班级管理',questionnaire:'问卷管理',backup:'数据备份',approval:'审批流程',studentDetail:'学生详情',academyEval:'学院评价',materialReview:'材料终审详情'};
   var $=function(s,r){return (r||document).querySelector(s)};
   var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
   var toastTimer;
@@ -59,6 +59,8 @@
     if(t.closest('[data-action="login"]')){$('#loginView').classList.add('hidden');$('#appView').classList.remove('hidden');navigate('dashboard');return}
     if(t.closest('[data-action="logout"]')){$('#appView').classList.add('hidden');$('#loginView').classList.remove('hidden');closeModal();return}
         var rv=t.closest('[data-action="review-material"]');if(rv){var tr=rv.closest('tr'),tds=tr?tr.querySelectorAll('td'):[];function st(i){return tds[i]?tds[i].textContent.trim():''}var q=s=>document.querySelector(s);if(q('#rvSubmitter'))q('#rvSubmitter').textContent=st(0);if(q('#rvName'))q('#rvName').textContent=st(1);if(q('#rvTask'))q('#rvTask').textContent=st(2);if(q('#rvDorm'))q('#rvDorm').textContent=st(3);if(q('#rvTime'))q('#rvTime').textContent=st(4);if(q('#rvScore'))q('#rvScore').textContent=st(5);navigate('materialReview');return}
+    var sd=t.closest('[data-action="student-detail"]');if(sd){navigate('studentDetail');return}
+    var ae=t.closest('[data-action="academy-eval"]');if(ae){var tr=ae.closest('tr'),tds=tr?tr.querySelectorAll('td'):[];function gt(i){return tds[i]?tds[i].textContent.trim():''}var q=x=>document.querySelector(x);if(q('#aeName'))q('#aeName').textContent=gt(0);if(q('#aeTotal'))q('#aeTotal').textContent=gt(5);navigate('academyEval');return}
     var nav=t.closest('[data-nav]');if(nav){navigate(nav.dataset.nav);return}
     var modal=t.closest('[data-modal]');if(modal){openModal(modal.dataset.modal,t.closest('tr'));return}
     if(t.closest('[data-action="close-modal"]')){closeModal();return}
