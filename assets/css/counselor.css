@@ -49,3 +49,9 @@
 .grade-pill.pass{background:var(--brand-soft);color:var(--brand)}
 .grade-pill.fail{background:var(--danger-bg);color:var(--danger-ink)}
 @media(max-width:1180px){.heat{grid-template-columns:repeat(6,minmax(0,1fr))}}
+
+/* 表格与卡片边界留白，居中协调 */
+.panel>.table-wrap{padding:0 var(--sp-6) var(--sp-2)}
+table.tbl-even{table-layout:fixed}
+table.tbl-even th,table.tbl-even td{text-align:center;padding-left:var(--sp-2);padding-right:var(--sp-2)}
+table.tbl-even th:first-child,table.tbl-even td:first-child{text-align:left;padding-left:var(--sp-4)}
